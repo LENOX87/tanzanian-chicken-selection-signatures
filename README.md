@@ -22,7 +22,7 @@ Input data
 
 |Dataset|NCBI BioProject|Description|
 |-|-|-|
-|Tanzanian indigenous chickens|[PRJNA1465188](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1465188)|197 individuals, 12 populations, 4 agro-ecological zones|
+|Tanzanian indigenous chickens|[PRJNA1465188](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1465188)|196 individuals, 12 populations, 4 agro-ecological zones|
 |Chinese reference breeds|[PRJNA1178335](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1178335)|40 individuals, 5 breeds|
 
 Starting point for all scripts: the joint-genotyped, filtered VCF
