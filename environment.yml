@@ -1,0 +1,25 @@
+name: popgen
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.14.4
+  - numpy>=1.23
+  - pandas>=1.5
+  - scikit-allel=1.3.13
+  - r-base=4.5.3
+  - r-ggplot2
+  - r-dplyr
+  - r-tidyr
+  - r-rcolorbrewer
+  - r-cowplot
+  - r-scales
+  - bcftools=1.21
+  - vcftools=0.1.17
+  - plink=1.9
+  - selscan=1.2.0
+  - bedtools=2.30
+  - bioconductor-variantannotation  # for VEP integration
+  # BEAGLE 5.4: download beagle.jar from https://faculty.washington.edu/browning/beagle/beagle.html
+  # VEP 105: install via https://www.ensembl.org/info/docs/tools/vep/script/vep_download.html
