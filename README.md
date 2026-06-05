@@ -1,22 +1,10 @@
 # \#Selection signature analysis — Tanzanian indigenous chickens
 
-Custom analysis code for a whole-genome study of selection signatures in Tanzanian indigenous chickens across four agro-ecological zones, with a
+Custom analysis code for a whole-genome study of selection signatures in Tanzanian indigenous chickens across four agro-ecological zones, with a cross-continental comparison to Chinese indigenous breeds.
 
-cross-continental comparison to Chinese indigenous breeds.
-
-
-
-The pipeline detects candidate regions under positive selection using four complementary frameworks — pooled heterozygosity (Hp), a three-statistic
-
-directional scan (FST × XP-EHH × π ratio), runs-of-homozygosity (ROH) islands, and a cross-study overlap permutation test — followed by candidate-variant
-
-annotation and frequency-pattern scoring.
-
-
+The pipeline detects candidate regions under positive selection using four complementary frameworks — pooled heterozygosity (Hp), a three-statistic directional scan (FST × XP-EHH × π ratio), runs-of-homozygosity (ROH) islands, and a cross-study overlap permutation test — followed by candidate variant annotation and frequency-pattern scoring.
 
 > \*\*Status:\*\* **manuscript under review.** Citation and DOI will be updated on acceptance.
-
-
 
 Input data
 
